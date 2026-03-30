@@ -1,0 +1,10 @@
+# Web
+Flask>=2.0
+
+# Scraping
+requests>=2.28
+beautifulsoup4>=4.11
+urllib3>=1.26
+
+# Optional WSGI server
+gunicorn>=20.1
